@@ -2,5 +2,5 @@
 
 Website profil dan katalog kemasan custom corrugated **Muna Box**.
 
-- Live custom domain: https://munabox.id
+- Live URL (HTTPS): https://al67543.github.io/muna-box/
 - Hosting: GitHub Pages
